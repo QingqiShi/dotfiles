@@ -7,6 +7,7 @@ Personal dotfiles managed with [chezmoi](https://www.chezmoi.io/).
 - **ZSH configuration** (`.zshrc`) with Oh My Zsh
 - **Powerlevel10k theme** configuration (`.p10k.zsh`)
 - **Ghostty terminal** configuration (`.config/ghostty/config.ghostty`)
+- **Bash configuration** (`.bashrc`) for the Homebrew bash that Claude Code runs its commands in (`CLAUDE_CODE_SHELL` in `~/.claude/settings.json`): it turns on `globstar`, so `**/` matches recursively as it does in ZSH
 - Cross-platform Homebrew setup (works on macOS and Linux)
 
 <img width="1045" height="627" alt="截屏2026-04-11 16 08 04" src="https://github.com/user-attachments/assets/9e955dc8-ffb6-49eb-8f4c-84b10e207fae" />
@@ -33,7 +34,7 @@ Powerlevel10k uses Nerd Font glyphs for its icons. Two easy options:
 
 ### 1. Install required tools
 ```bash
-brew install chezmoi tmux fzf thefuck direnv nvm
+brew install chezmoi tmux fzf thefuck direnv nvm bash
 ```
 
 ### 2. Install Oh My Zsh
